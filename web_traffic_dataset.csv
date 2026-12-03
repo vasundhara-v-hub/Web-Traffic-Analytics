@@ -1,0 +1,1001 @@
+SessionID,UserID,PageViews,SessionDuration,TrafficSource,Device,LandingPage,ExitPage,Bounce,Conversion
+S0001,U0103,14,283,Google,Mobile,Home,Blog,No,Yes
+S0002,U0436,3,347,Direct,Mobile,Products,Products,No,No
+S0003,U0271,13,616,Referral,Desktop,Products,Contact,No,No
+S0004,U0107,6,175,Referral,Mobile,Pricing,Contact,No,No
+S0005,U0072,1,20,Google,Mobile,Blog,Blog,Yes,No
+S0006,U0021,7,738,Referral,Mobile,Products,Products,No,No
+S0007,U0615,15,810,Referral,Mobile,Blog,Contact,No,No
+S0008,U0122,15,111,Referral,Desktop,Pricing,Products,No,Yes
+S0009,U0467,1,788,Direct,Mobile,Blog,Products,Yes,No
+S0010,U0215,9,223,Google,Desktop,Pricing,Pricing,No,No
+S0011,U0331,1,1121,Referral,Desktop,Home,Contact,Yes,No
+S0012,U0459,1,410,Social Media,Mobile,Blog,Contact,Yes,No
+S0013,U0088,15,597,Social Media,Tablet,Blog,Pricing,No,Yes
+S0014,U0373,7,898,Social Media,Mobile,Home,Blog,No,Yes
+S0015,U0100,2,1079,Social Media,Tablet,Blog,Pricing,No,No
+S0016,U0664,14,601,Direct,Mobile,Home,Contact,No,No
+S0017,U0131,5,1119,Referral,Desktop,Products,Contact,No,Yes
+S0018,U0662,8,101,Google,Mobile,Pricing,Checkout,No,Yes
+S0019,U0309,8,682,Referral,Mobile,Home,Blog,No,No
+S0020,U0344,3,723,Direct,Desktop,Blog,Pricing,No,Yes
+S0021,U0492,7,945,Social Media,Desktop,Home,Home,No,Yes
+S0022,U0414,3,251,Direct,Mobile,Blog,Home,No,No
+S0023,U0386,6,11,Referral,Mobile,Products,Blog,No,Yes
+S0024,U0192,6,234,Google,Desktop,Home,Pricing,No,No
+S0025,U0277,3,810,Direct,Desktop,Products,Pricing,No,No
+S0026,U0161,7,598,Google,Tablet,Pricing,Products,No,No
+S0027,U0460,3,125,Direct,Desktop,Blog,Contact,No,No
+S0028,U0314,8,927,Google,Tablet,Blog,About,No,No
+S0029,U0022,10,1136,Google,Desktop,Products,Checkout,No,No
+S0030,U0253,4,203,Social Media,Mobile,Pricing,Blog,No,No
+S0031,U0561,15,1199,Google,Mobile,Home,About,No,No
+S0032,U0475,15,880,Social Media,Desktop,Home,About,No,No
+S0033,U0059,13,99,Referral,Desktop,Blog,Blog,No,No
+S0034,U0511,1,131,Referral,Mobile,Products,Pricing,Yes,No
+S0035,U0682,4,152,Social Media,Mobile,Products,Blog,No,No
+S0036,U0476,14,1003,Social Media,Tablet,Home,About,No,Yes
+S0037,U0700,7,115,Direct,Mobile,Pricing,Contact,No,Yes
+S0038,U0190,11,896,Direct,Mobile,Pricing,Checkout,No,No
+S0039,U0687,4,437,Direct,Mobile,Home,Checkout,No,No
+S0040,U0563,13,326,Referral,Mobile,Home,Contact,No,No
+S0041,U0567,6,644,Direct,Mobile,Products,Contact,No,No
+S0042,U0244,9,18,Google,Mobile,Pricing,Pricing,No,No
+S0043,U0505,1,783,Google,Mobile,Home,Home,Yes,No
+S0044,U0131,13,1106,Direct,Desktop,Home,Blog,No,Yes
+S0045,U0485,5,232,Google,Mobile,Blog,Checkout,No,No
+S0046,U0647,11,562,Referral,Desktop,Home,Contact,No,No
+S0047,U0021,7,725,Google,Desktop,Home,Blog,No,No
+S0048,U0167,1,1117,Referral,Mobile,Pricing,Checkout,Yes,No
+S0049,U0274,14,120,Social Media,Desktop,Products,Contact,No,Yes
+S0050,U0388,4,260,Social Media,Mobile,Pricing,Checkout,No,No
+S0051,U0601,6,392,Social Media,Desktop,Products,Pricing,No,No
+S0052,U0316,2,16,Social Media,Mobile,Blog,Home,No,No
+S0053,U0014,10,468,Google,Desktop,Home,Home,No,No
+S0054,U0242,5,1117,Direct,Desktop,Blog,Contact,No,No
+S0055,U0346,11,217,Google,Mobile,Products,Checkout,No,No
+S0056,U0565,10,909,Referral,Mobile,Pricing,Pricing,No,No
+S0057,U0340,1,31,Google,Desktop,Pricing,Products,Yes,No
+S0058,U0092,6,419,Google,Desktop,Blog,Blog,No,No
+S0059,U0367,6,904,Referral,Mobile,Products,Blog,No,No
+S0060,U0455,13,524,Social Media,Desktop,Blog,About,No,Yes
+S0061,U0428,15,1160,Social Media,Mobile,Blog,Pricing,No,Yes
+S0062,U0509,15,818,Social Media,Desktop,Home,Checkout,No,Yes
+S0063,U0035,4,883,Direct,Mobile,Blog,About,No,No
+S0064,U0206,13,23,Referral,Desktop,Home,Contact,No,No
+S0065,U0081,8,980,Referral,Mobile,Home,Checkout,No,Yes
+S0066,U0562,4,987,Google,Mobile,Pricing,About,No,No
+S0067,U0388,8,1023,Direct,Mobile,Home,Home,No,No
+S0068,U0002,15,1045,Social Media,Mobile,Home,Blog,No,Yes
+S0069,U0390,13,96,Direct,Mobile,Pricing,Checkout,No,Yes
+S0070,U0566,8,918,Referral,Mobile,Blog,About,No,No
+S0071,U0106,5,131,Referral,Desktop,Products,Home,No,No
+S0072,U0477,13,1180,Google,Mobile,Products,Pricing,No,No
+S0073,U0402,15,759,Google,Mobile,Products,About,No,Yes
+S0074,U0556,4,694,Referral,Mobile,Blog,Contact,No,No
+S0075,U0162,12,318,Social Media,Mobile,Home,Contact,No,No
+S0076,U0202,13,704,Social Media,Mobile,Products,Contact,No,No
+S0077,U0270,2,297,Direct,Mobile,Blog,Checkout,No,No
+S0078,U0271,11,316,Referral,Mobile,Home,Blog,No,No
+S0079,U0456,15,923,Referral,Mobile,Pricing,About,No,No
+S0080,U0462,3,671,Social Media,Mobile,Products,Pricing,No,No
+S0081,U0252,3,558,Social Media,Desktop,Home,About,No,Yes
+S0082,U0296,4,321,Referral,Mobile,Products,Blog,No,No
+S0083,U0338,4,882,Google,Mobile,Products,Home,No,Yes
+S0084,U0053,10,1092,Referral,Tablet,Products,Blog,No,No
+S0085,U0217,11,933,Referral,Mobile,Home,Contact,No,Yes
+S0086,U0188,11,764,Social Media,Desktop,Blog,Checkout,No,No
+S0087,U0380,5,44,Social Media,Mobile,Home,Home,No,No
+S0088,U0493,4,454,Google,Desktop,Products,Checkout,No,No
+S0089,U0041,11,102,Google,Desktop,Home,Contact,No,No
+S0090,U0157,14,362,Direct,Mobile,Pricing,Products,No,No
+S0091,U0015,10,912,Referral,Tablet,Blog,Blog,No,No
+S0092,U0065,8,871,Social Media,Mobile,Home,Blog,No,Yes
+S0093,U0521,6,168,Google,Mobile,Pricing,Pricing,No,No
+S0094,U0344,6,966,Direct,Desktop,Blog,About,No,No
+S0095,U0129,8,33,Direct,Desktop,Pricing,Home,No,No
+S0096,U0648,7,413,Social Media,Mobile,Blog,Checkout,No,No
+S0097,U0472,15,814,Social Media,Mobile,Home,Home,No,Yes
+S0098,U0063,10,525,Direct,Mobile,Pricing,Pricing,No,Yes
+S0099,U0139,14,741,Google,Mobile,Products,Pricing,No,No
+S0100,U0499,11,541,Direct,Desktop,Pricing,Checkout,No,Yes
+S0101,U0593,12,965,Referral,Mobile,Blog,About,No,No
+S0102,U0392,10,161,Referral,Mobile,Home,Checkout,No,No
+S0103,U0675,13,956,Social Media,Mobile,Blog,Checkout,No,Yes
+S0104,U0419,8,617,Google,Mobile,Pricing,Contact,No,No
+S0105,U0289,14,429,Google,Mobile,Pricing,About,No,Yes
+S0106,U0379,2,1150,Referral,Desktop,Products,Blog,No,No
+S0107,U0490,9,875,Direct,Tablet,Home,Contact,No,Yes
+S0108,U0231,1,587,Social Media,Desktop,Home,Products,Yes,No
+S0109,U0041,15,344,Direct,Mobile,Pricing,About,No,Yes
+S0110,U0028,8,941,Direct,Desktop,Home,Pricing,No,No
+S0111,U0135,12,304,Direct,Desktop,Products,Contact,No,No
+S0112,U0201,11,764,Google,Desktop,Blog,About,No,No
+S0113,U0033,12,195,Referral,Mobile,Home,Home,No,No
+S0114,U0048,12,646,Google,Mobile,Pricing,Checkout,No,No
+S0115,U0503,4,539,Referral,Mobile,Blog,Products,No,No
+S0116,U0407,4,30,Social Media,Mobile,Blog,Blog,No,No
+S0117,U0574,5,920,Social Media,Mobile,Products,Checkout,No,No
+S0118,U0099,8,876,Direct,Mobile,Pricing,Home,No,No
+S0119,U0684,5,803,Referral,Mobile,Home,Home,No,No
+S0120,U0547,8,109,Referral,Desktop,Pricing,Products,No,No
+S0121,U0613,15,761,Referral,Mobile,Blog,Blog,No,No
+S0122,U0462,10,487,Direct,Mobile,Pricing,Pricing,No,No
+S0123,U0643,1,949,Direct,Tablet,Home,Contact,Yes,No
+S0124,U0005,12,535,Social Media,Tablet,Home,Blog,No,Yes
+S0125,U0218,15,343,Google,Desktop,Products,About,No,Yes
+S0126,U0503,10,11,Referral,Tablet,Home,Home,No,Yes
+S0127,U0398,9,384,Referral,Mobile,Home,About,No,No
+S0128,U0393,6,302,Google,Tablet,Pricing,Pricing,No,Yes
+S0129,U0207,3,846,Referral,Mobile,Pricing,About,No,No
+S0130,U0015,13,1014,Direct,Mobile,Blog,Blog,No,Yes
+S0131,U0554,14,562,Direct,Mobile,Products,About,No,Yes
+S0132,U0461,8,327,Referral,Mobile,Pricing,Pricing,No,No
+S0133,U0691,9,390,Direct,Mobile,Home,Pricing,No,No
+S0134,U0575,6,23,Direct,Desktop,Blog,Pricing,No,Yes
+S0135,U0241,11,513,Referral,Desktop,Pricing,Blog,No,No
+S0136,U0564,7,240,Social Media,Desktop,Products,Pricing,No,No
+S0137,U0096,1,1117,Google,Mobile,Products,Home,Yes,No
+S0138,U0485,14,139,Direct,Desktop,Blog,Checkout,No,Yes
+S0139,U0407,5,847,Social Media,Desktop,Blog,Pricing,No,No
+S0140,U0231,5,1178,Direct,Mobile,Blog,About,No,No
+S0141,U0655,10,900,Direct,Desktop,Blog,Contact,No,Yes
+S0142,U0171,14,37,Google,Mobile,Blog,About,No,No
+S0143,U0541,4,75,Direct,Mobile,Home,Contact,No,No
+S0144,U0036,6,1196,Google,Tablet,Home,About,No,No
+S0145,U0525,7,270,Google,Mobile,Pricing,Blog,No,No
+S0146,U0160,9,469,Google,Mobile,Products,About,No,No
+S0147,U0699,1,310,Social Media,Desktop,Home,Blog,Yes,No
+S0148,U0243,15,928,Referral,Desktop,Home,Blog,No,No
+S0149,U0086,6,296,Social Media,Mobile,Home,Pricing,No,No
+S0150,U0578,7,1043,Referral,Mobile,Pricing,Home,No,No
+S0151,U0682,3,639,Referral,Mobile,Blog,Contact,No,No
+S0152,U0557,8,279,Google,Desktop,Pricing,Pricing,No,Yes
+S0153,U0574,15,601,Direct,Mobile,Products,Pricing,No,No
+S0154,U0646,5,853,Google,Mobile,Products,Checkout,No,No
+S0155,U0028,15,871,Direct,Tablet,Products,Blog,No,No
+S0156,U0620,9,142,Referral,Mobile,Products,Blog,No,No
+S0157,U0556,5,981,Google,Mobile,Home,Contact,No,No
+S0158,U0340,9,522,Direct,Mobile,Home,About,No,Yes
+S0159,U0331,10,322,Social Media,Desktop,Pricing,About,No,No
+S0160,U0640,4,585,Direct,Mobile,Blog,Pricing,No,No
+S0161,U0506,9,895,Google,Mobile,Products,Products,No,Yes
+S0162,U0348,5,1154,Social Media,Desktop,Pricing,Products,No,Yes
+S0163,U0473,10,1140,Direct,Mobile,Home,About,No,No
+S0164,U0231,9,696,Direct,Mobile,Home,Products,No,Yes
+S0165,U0190,3,174,Direct,Mobile,Blog,Checkout,No,No
+S0166,U0225,15,314,Direct,Mobile,Blog,About,No,No
+S0167,U0385,4,165,Direct,Mobile,Blog,Blog,No,No
+S0168,U0377,9,629,Social Media,Mobile,Pricing,Pricing,No,No
+S0169,U0283,10,966,Referral,Mobile,Home,Home,No,No
+S0170,U0633,11,343,Social Media,Mobile,Home,Pricing,No,Yes
+S0171,U0628,6,978,Social Media,Desktop,Blog,About,No,No
+S0172,U0259,2,520,Social Media,Tablet,Products,Checkout,No,No
+S0173,U0359,7,1053,Referral,Desktop,Blog,About,No,No
+S0174,U0456,2,291,Google,Desktop,Pricing,Pricing,No,No
+S0175,U0411,11,806,Referral,Mobile,Blog,Checkout,No,No
+S0176,U0649,2,1034,Social Media,Tablet,Blog,Checkout,No,No
+S0177,U0318,11,128,Direct,Mobile,Pricing,Checkout,No,No
+S0178,U0677,1,1068,Direct,Tablet,Blog,Contact,Yes,No
+S0179,U0225,11,207,Social Media,Tablet,Home,About,No,No
+S0180,U0234,11,494,Direct,Desktop,Products,Products,No,No
+S0181,U0684,12,1092,Social Media,Tablet,Blog,Products,No,No
+S0182,U0664,11,846,Direct,Desktop,Pricing,About,No,No
+S0183,U0374,3,1194,Referral,Mobile,Products,About,No,No
+S0184,U0672,6,1018,Google,Mobile,Pricing,Contact,No,No
+S0185,U0608,8,700,Google,Desktop,Products,Products,No,No
+S0186,U0472,9,1045,Referral,Mobile,Products,About,No,No
+S0187,U0233,7,499,Referral,Desktop,Blog,About,No,No
+S0188,U0692,4,285,Social Media,Tablet,Home,Contact,No,No
+S0189,U0113,6,702,Social Media,Mobile,Blog,Contact,No,No
+S0190,U0497,5,251,Social Media,Desktop,Pricing,Pricing,No,No
+S0191,U0442,8,135,Direct,Tablet,Pricing,Contact,No,No
+S0192,U0564,1,226,Social Media,Tablet,Products,Home,Yes,No
+S0193,U0268,1,1072,Referral,Tablet,Products,Products,Yes,No
+S0194,U0510,13,504,Google,Mobile,Home,Pricing,No,No
+S0195,U0386,15,436,Direct,Tablet,Blog,Home,No,Yes
+S0196,U0387,11,928,Social Media,Desktop,Pricing,About,No,No
+S0197,U0113,6,160,Direct,Mobile,Products,About,No,No
+S0198,U0613,10,393,Direct,Mobile,Home,Pricing,No,No
+S0199,U0625,12,317,Social Media,Desktop,Pricing,Contact,No,No
+S0200,U0081,2,755,Direct,Mobile,Products,Checkout,No,No
+S0201,U0699,5,901,Google,Desktop,Pricing,Checkout,No,No
+S0202,U0113,1,384,Referral,Desktop,Home,About,Yes,No
+S0203,U0002,7,1041,Referral,Mobile,Home,Checkout,No,No
+S0204,U0642,1,138,Google,Desktop,Pricing,Blog,Yes,No
+S0205,U0220,4,1024,Direct,Desktop,Blog,Pricing,No,No
+S0206,U0566,9,678,Social Media,Mobile,Pricing,Home,No,No
+S0207,U0225,1,526,Direct,Mobile,Products,Pricing,Yes,No
+S0208,U0385,4,95,Google,Mobile,Blog,Products,No,No
+S0209,U0403,6,320,Direct,Mobile,Products,Contact,No,No
+S0210,U0638,6,1152,Referral,Tablet,Pricing,Contact,No,No
+S0211,U0130,12,436,Direct,Mobile,Blog,Pricing,No,Yes
+S0212,U0053,15,123,Google,Desktop,Products,About,No,No
+S0213,U0684,13,1178,Referral,Mobile,Pricing,About,No,Yes
+S0214,U0672,8,312,Direct,Mobile,Pricing,Blog,No,No
+S0215,U0416,1,753,Direct,Desktop,Blog,Blog,Yes,No
+S0216,U0247,7,597,Referral,Desktop,Pricing,Contact,No,No
+S0217,U0439,1,996,Social Media,Mobile,Home,Blog,Yes,No
+S0218,U0203,13,354,Referral,Mobile,Products,Home,No,Yes
+S0219,U0184,14,823,Social Media,Mobile,Products,Blog,No,Yes
+S0220,U0123,7,810,Google,Mobile,Pricing,Home,No,No
+S0221,U0401,3,1034,Google,Desktop,Pricing,Blog,No,No
+S0222,U0294,11,1180,Referral,Mobile,Home,Contact,No,No
+S0223,U0280,8,1086,Referral,Mobile,Blog,Contact,No,Yes
+S0224,U0610,3,1102,Google,Mobile,Pricing,Home,No,No
+S0225,U0198,14,370,Social Media,Tablet,Pricing,Pricing,No,No
+S0226,U0511,14,1019,Google,Tablet,Pricing,Contact,No,Yes
+S0227,U0144,13,713,Referral,Mobile,Pricing,Pricing,No,No
+S0228,U0609,1,584,Google,Desktop,Products,About,Yes,No
+S0229,U0201,13,1194,Referral,Mobile,Pricing,Home,No,Yes
+S0230,U0124,13,1122,Referral,Mobile,Products,Checkout,No,No
+S0231,U0187,14,697,Google,Desktop,Pricing,Contact,No,No
+S0232,U0326,8,790,Social Media,Tablet,Blog,Products,No,No
+S0233,U0464,3,594,Direct,Tablet,Home,About,No,No
+S0234,U0349,2,598,Google,Desktop,Blog,Pricing,No,No
+S0235,U0660,1,1192,Direct,Mobile,Pricing,Contact,Yes,No
+S0236,U0403,14,498,Google,Desktop,Pricing,Home,No,Yes
+S0237,U0346,3,980,Direct,Mobile,Pricing,Checkout,No,No
+S0238,U0511,15,1135,Social Media,Desktop,Blog,Blog,No,No
+S0239,U0147,2,503,Social Media,Mobile,Pricing,Checkout,No,No
+S0240,U0148,2,28,Google,Desktop,Blog,Products,No,No
+S0241,U0489,6,406,Referral,Mobile,Products,Pricing,No,No
+S0242,U0640,12,1010,Direct,Mobile,Home,About,No,No
+S0243,U0551,1,860,Referral,Tablet,Home,Checkout,Yes,No
+S0244,U0338,2,831,Referral,Mobile,Blog,Home,No,Yes
+S0245,U0641,14,464,Referral,Mobile,Products,Products,No,No
+S0246,U0473,6,734,Social Media,Mobile,Blog,Home,No,No
+S0247,U0151,3,1098,Google,Mobile,Products,Contact,No,No
+S0248,U0415,15,1109,Google,Mobile,Pricing,Blog,No,Yes
+S0249,U0298,4,720,Social Media,Mobile,Products,About,No,No
+S0250,U0611,1,152,Social Media,Desktop,Products,Home,Yes,No
+S0251,U0263,8,926,Google,Mobile,Products,Pricing,No,Yes
+S0252,U0144,13,837,Referral,Tablet,Home,Contact,No,No
+S0253,U0346,7,614,Direct,Desktop,Products,Contact,No,Yes
+S0254,U0624,7,314,Direct,Mobile,Pricing,About,No,No
+S0255,U0572,3,745,Direct,Desktop,Pricing,Contact,No,No
+S0256,U0002,10,300,Referral,Mobile,Pricing,Pricing,No,Yes
+S0257,U0304,10,111,Google,Desktop,Products,Home,No,No
+S0258,U0254,3,876,Social Media,Mobile,Blog,About,No,No
+S0259,U0652,14,977,Google,Mobile,Blog,Contact,No,Yes
+S0260,U0453,2,983,Referral,Desktop,Pricing,Contact,No,No
+S0261,U0037,12,851,Social Media,Tablet,Home,Pricing,No,No
+S0262,U0160,1,971,Referral,Desktop,Blog,Blog,Yes,No
+S0263,U0009,7,951,Direct,Mobile,Products,Blog,No,No
+S0264,U0233,7,1036,Direct,Desktop,Blog,Checkout,No,No
+S0265,U0099,12,94,Referral,Mobile,Pricing,Contact,No,No
+S0266,U0659,2,337,Social Media,Mobile,Home,Home,No,No
+S0267,U0208,7,825,Social Media,Mobile,Blog,About,No,No
+S0268,U0131,13,463,Google,Desktop,Blog,Contact,No,No
+S0269,U0404,8,638,Direct,Mobile,Pricing,Products,No,No
+S0270,U0152,1,1187,Google,Mobile,Home,About,Yes,No
+S0271,U0054,9,674,Google,Desktop,Home,Checkout,No,No
+S0272,U0120,7,21,Referral,Mobile,Pricing,Blog,No,No
+S0273,U0673,3,1166,Referral,Mobile,Products,Contact,No,Yes
+S0274,U0628,8,313,Google,Mobile,Blog,Pricing,No,No
+S0275,U0587,7,984,Direct,Tablet,Products,Products,No,No
+S0276,U0625,11,792,Referral,Mobile,Blog,Contact,No,Yes
+S0277,U0420,15,52,Google,Mobile,Blog,Checkout,No,Yes
+S0278,U0422,13,953,Google,Desktop,Products,Home,No,Yes
+S0279,U0104,8,352,Google,Desktop,Pricing,Products,No,No
+S0280,U0254,6,507,Google,Mobile,Pricing,Checkout,No,No
+S0281,U0227,9,373,Google,Desktop,Blog,Contact,No,No
+S0282,U0112,15,900,Google,Desktop,Pricing,Home,No,No
+S0283,U0510,5,436,Referral,Desktop,Blog,Products,No,No
+S0284,U0473,3,1014,Direct,Mobile,Pricing,Home,No,No
+S0285,U0099,3,30,Google,Desktop,Blog,Home,No,No
+S0286,U0153,1,416,Social Media,Mobile,Pricing,Products,Yes,No
+S0287,U0338,12,628,Referral,Mobile,Home,Products,No,No
+S0288,U0163,15,1024,Referral,Mobile,Products,Home,No,Yes
+S0289,U0681,8,345,Google,Mobile,Home,Checkout,No,No
+S0290,U0161,2,1150,Referral,Mobile,Products,Blog,No,Yes
+S0291,U0580,3,1157,Google,Desktop,Products,Products,No,No
+S0292,U0398,8,408,Direct,Mobile,Blog,Contact,No,No
+S0293,U0277,14,802,Direct,Mobile,Products,About,No,No
+S0294,U0504,8,724,Referral,Mobile,Home,Pricing,No,No
+S0295,U0392,14,60,Referral,Mobile,Home,Home,No,Yes
+S0296,U0135,11,333,Social Media,Tablet,Pricing,Home,No,No
+S0297,U0195,4,798,Referral,Mobile,Home,Pricing,No,No
+S0298,U0401,4,150,Social Media,Mobile,Pricing,Blog,No,No
+S0299,U0640,5,479,Direct,Mobile,Products,Pricing,No,No
+S0300,U0033,6,796,Direct,Mobile,Home,Products,No,No
+S0301,U0688,5,973,Google,Mobile,Products,Pricing,No,No
+S0302,U0460,14,1017,Direct,Desktop,Home,Home,No,Yes
+S0303,U0470,15,382,Social Media,Tablet,Home,Pricing,No,Yes
+S0304,U0375,7,503,Referral,Mobile,Pricing,About,No,Yes
+S0305,U0022,2,760,Google,Desktop,Products,Contact,No,No
+S0306,U0670,7,1189,Social Media,Desktop,Home,Products,No,No
+S0307,U0038,10,300,Referral,Desktop,Blog,Pricing,No,No
+S0308,U0230,7,1177,Google,Mobile,Products,Home,No,Yes
+S0309,U0365,1,115,Direct,Mobile,Products,Checkout,Yes,No
+S0310,U0563,7,679,Social Media,Mobile,Products,Contact,No,No
+S0311,U0438,5,11,Referral,Desktop,Pricing,Products,No,No
+S0312,U0283,3,598,Google,Desktop,Blog,Home,No,No
+S0313,U0027,13,653,Google,Mobile,Products,Blog,No,No
+S0314,U0226,3,99,Direct,Mobile,Home,About,No,No
+S0315,U0277,4,359,Referral,Tablet,Home,Blog,No,No
+S0316,U0609,13,1141,Direct,Desktop,Pricing,About,No,Yes
+S0317,U0284,12,1072,Direct,Tablet,Home,Pricing,No,No
+S0318,U0481,2,918,Referral,Desktop,Products,Products,No,No
+S0319,U0453,2,168,Referral,Mobile,Home,Pricing,No,No
+S0320,U0659,1,968,Referral,Desktop,Products,About,Yes,No
+S0321,U0516,15,321,Social Media,Desktop,Home,About,No,Yes
+S0322,U0547,5,454,Referral,Mobile,Blog,About,No,No
+S0323,U0192,4,307,Google,Mobile,Pricing,Contact,No,No
+S0324,U0049,11,961,Direct,Desktop,Pricing,Home,No,Yes
+S0325,U0512,10,45,Social Media,Mobile,Blog,Products,No,Yes
+S0326,U0017,15,1117,Referral,Desktop,Blog,Pricing,No,No
+S0327,U0172,2,568,Social Media,Desktop,Pricing,Pricing,No,No
+S0328,U0220,3,900,Referral,Tablet,Blog,Blog,No,No
+S0329,U0158,7,150,Social Media,Mobile,Products,About,No,No
+S0330,U0477,7,896,Direct,Mobile,Home,Checkout,No,Yes
+S0331,U0046,12,1151,Direct,Desktop,Pricing,About,No,Yes
+S0332,U0373,4,735,Google,Mobile,Blog,About,No,No
+S0333,U0518,5,1059,Google,Desktop,Products,Checkout,No,No
+S0334,U0099,5,530,Referral,Desktop,Pricing,Pricing,No,No
+S0335,U0037,6,19,Direct,Mobile,Blog,Blog,No,No
+S0336,U0280,14,993,Social Media,Mobile,Pricing,Home,No,No
+S0337,U0349,9,387,Social Media,Mobile,Blog,Checkout,No,Yes
+S0338,U0497,2,691,Social Media,Mobile,Pricing,Contact,No,No
+S0339,U0302,5,593,Google,Tablet,Products,Products,No,No
+S0340,U0181,12,161,Social Media,Desktop,Products,Checkout,No,No
+S0341,U0607,3,729,Google,Desktop,Home,Home,No,No
+S0342,U0099,4,1082,Google,Desktop,Pricing,Pricing,No,No
+S0343,U0700,10,1187,Referral,Mobile,Home,Contact,No,No
+S0344,U0116,6,868,Social Media,Tablet,Pricing,Contact,No,No
+S0345,U0191,12,59,Social Media,Desktop,Blog,Contact,No,No
+S0346,U0253,8,673,Direct,Desktop,Blog,About,No,No
+S0347,U0161,1,540,Referral,Desktop,Home,Products,Yes,No
+S0348,U0256,10,1093,Direct,Mobile,Pricing,Pricing,No,No
+S0349,U0323,14,1200,Referral,Desktop,Home,Pricing,No,Yes
+S0350,U0128,8,866,Social Media,Mobile,Products,Contact,No,Yes
+S0351,U0018,11,155,Google,Mobile,Home,Pricing,No,No
+S0352,U0566,14,924,Google,Mobile,Home,Products,No,No
+S0353,U0570,7,1002,Google,Tablet,Blog,Products,No,Yes
+S0354,U0323,1,251,Google,Desktop,Home,Blog,Yes,No
+S0355,U0686,2,590,Google,Desktop,Pricing,Checkout,No,No
+S0356,U0626,3,696,Direct,Desktop,Blog,Checkout,No,No
+S0357,U0288,1,492,Referral,Desktop,Home,Blog,Yes,Yes
+S0358,U0663,14,1141,Social Media,Tablet,Products,Home,No,Yes
+S0359,U0639,9,682,Direct,Mobile,Home,Checkout,No,No
+S0360,U0155,8,640,Referral,Mobile,Home,Products,No,No
+S0361,U0490,2,670,Google,Mobile,Home,Products,No,No
+S0362,U0386,13,671,Referral,Desktop,Blog,Checkout,No,No
+S0363,U0104,9,814,Referral,Desktop,Pricing,Products,No,Yes
+S0364,U0393,7,428,Google,Mobile,Products,Blog,No,Yes
+S0365,U0246,9,997,Google,Mobile,Home,Contact,No,No
+S0366,U0176,6,1193,Google,Desktop,Pricing,Contact,No,Yes
+S0367,U0039,6,659,Social Media,Mobile,Pricing,Pricing,No,No
+S0368,U0477,11,978,Google,Desktop,Blog,Contact,No,No
+S0369,U0682,14,599,Social Media,Tablet,Products,About,No,Yes
+S0370,U0538,4,1110,Google,Mobile,Blog,Blog,No,No
+S0371,U0408,10,518,Social Media,Mobile,Pricing,Products,No,No
+S0372,U0525,10,450,Referral,Desktop,Pricing,Checkout,No,Yes
+S0373,U0506,13,930,Direct,Desktop,Pricing,Contact,No,Yes
+S0374,U0036,13,779,Referral,Mobile,Blog,Blog,No,No
+S0375,U0685,2,272,Referral,Tablet,Products,Contact,No,No
+S0376,U0020,7,646,Google,Mobile,Home,Home,No,No
+S0377,U0321,5,1200,Social Media,Mobile,Blog,Products,No,No
+S0378,U0512,11,468,Direct,Desktop,Pricing,Home,No,No
+S0379,U0400,6,1008,Google,Desktop,Blog,Products,No,No
+S0380,U0654,2,709,Google,Mobile,Pricing,Blog,No,No
+S0381,U0471,5,311,Google,Desktop,Home,Pricing,No,No
+S0382,U0143,10,1135,Referral,Desktop,Home,Contact,No,No
+S0383,U0092,4,563,Social Media,Mobile,Products,Contact,No,Yes
+S0384,U0354,9,297,Social Media,Mobile,Pricing,About,No,Yes
+S0385,U0051,6,1200,Direct,Desktop,Products,Checkout,No,No
+S0386,U0665,2,630,Social Media,Mobile,Products,Home,No,No
+S0387,U0698,1,1015,Social Media,Mobile,Home,Contact,Yes,No
+S0388,U0575,5,45,Google,Mobile,Blog,Blog,No,No
+S0389,U0190,9,753,Google,Desktop,Blog,Pricing,No,No
+S0390,U0125,6,362,Referral,Desktop,Products,Checkout,No,No
+S0391,U0150,10,82,Google,Desktop,Home,Blog,No,No
+S0392,U0314,12,657,Google,Mobile,Pricing,Home,No,No
+S0393,U0570,7,1103,Google,Desktop,Blog,About,No,Yes
+S0394,U0342,5,434,Google,Desktop,Products,Contact,No,Yes
+S0395,U0305,10,1008,Referral,Desktop,Blog,Blog,No,No
+S0396,U0692,6,717,Google,Tablet,Blog,Checkout,No,Yes
+S0397,U0682,5,570,Direct,Mobile,Pricing,Products,No,No
+S0398,U0054,11,837,Direct,Desktop,Home,Pricing,No,No
+S0399,U0444,9,965,Direct,Mobile,Pricing,Checkout,No,No
+S0400,U0613,15,526,Direct,Mobile,Home,Blog,No,Yes
+S0401,U0264,6,437,Google,Mobile,Blog,Pricing,No,No
+S0402,U0053,11,169,Direct,Mobile,Products,Contact,No,No
+S0403,U0572,8,158,Google,Mobile,Pricing,Products,No,No
+S0404,U0620,2,785,Referral,Desktop,Home,About,No,No
+S0405,U0005,12,76,Direct,Mobile,Blog,Checkout,No,No
+S0406,U0103,13,1023,Social Media,Desktop,Home,About,No,No
+S0407,U0196,9,390,Direct,Mobile,Home,Products,No,No
+S0408,U0350,5,67,Direct,Mobile,Home,Pricing,No,Yes
+S0409,U0047,7,351,Google,Desktop,Blog,Contact,No,No
+S0410,U0656,10,1163,Direct,Mobile,Products,Blog,No,No
+S0411,U0269,13,736,Social Media,Mobile,Products,Products,No,Yes
+S0412,U0370,1,779,Google,Desktop,Products,Home,Yes,No
+S0413,U0636,10,623,Google,Mobile,Home,Pricing,No,No
+S0414,U0106,5,363,Referral,Mobile,Blog,About,No,No
+S0415,U0670,12,125,Referral,Mobile,Home,Checkout,No,No
+S0416,U0659,14,671,Direct,Tablet,Products,Products,No,No
+S0417,U0657,10,462,Referral,Desktop,Products,About,No,No
+S0418,U0120,14,296,Referral,Desktop,Blog,Pricing,No,No
+S0419,U0604,2,1026,Referral,Desktop,Home,About,No,No
+S0420,U0058,12,320,Google,Mobile,Pricing,Products,No,No
+S0421,U0346,6,217,Google,Mobile,Pricing,Pricing,No,No
+S0422,U0474,11,627,Google,Desktop,Products,Home,No,Yes
+S0423,U0117,1,455,Referral,Mobile,Blog,Products,Yes,No
+S0424,U0127,3,679,Google,Mobile,Home,Blog,No,No
+S0425,U0393,5,642,Referral,Mobile,Home,Contact,No,No
+S0426,U0641,4,64,Google,Mobile,Products,Products,No,No
+S0427,U0058,3,921,Google,Tablet,Products,Pricing,No,No
+S0428,U0634,10,1045,Social Media,Mobile,Home,Checkout,No,No
+S0429,U0513,13,666,Direct,Mobile,Home,Contact,No,No
+S0430,U0096,5,989,Referral,Mobile,Products,Products,No,No
+S0431,U0638,11,524,Social Media,Tablet,Home,Home,No,Yes
+S0432,U0118,8,246,Google,Mobile,Pricing,Checkout,No,No
+S0433,U0560,11,357,Referral,Mobile,Products,Home,No,No
+S0434,U0601,4,636,Google,Desktop,Home,Blog,No,No
+S0435,U0488,1,1137,Direct,Desktop,Products,Checkout,Yes,No
+S0436,U0237,11,639,Social Media,Mobile,Blog,About,No,No
+S0437,U0272,7,373,Direct,Mobile,Products,Checkout,No,No
+S0438,U0189,8,330,Social Media,Mobile,Products,Contact,No,No
+S0439,U0447,3,295,Google,Mobile,Blog,Checkout,No,No
+S0440,U0581,6,158,Direct,Mobile,Pricing,Pricing,No,No
+S0441,U0247,2,1117,Direct,Mobile,Home,Pricing,No,No
+S0442,U0076,7,415,Google,Mobile,Blog,About,No,Yes
+S0443,U0154,15,987,Direct,Mobile,Products,Checkout,No,Yes
+S0444,U0656,8,465,Referral,Desktop,Home,Home,No,Yes
+S0445,U0435,6,809,Social Media,Tablet,Blog,Home,No,Yes
+S0446,U0086,6,1194,Social Media,Desktop,Home,Products,No,No
+S0447,U0697,5,1022,Social Media,Mobile,Home,Blog,No,Yes
+S0448,U0285,8,793,Referral,Mobile,Blog,Contact,No,Yes
+S0449,U0220,1,469,Social Media,Tablet,Home,Blog,Yes,No
+S0450,U0069,10,747,Google,Mobile,Pricing,Checkout,No,Yes
+S0451,U0047,4,518,Direct,Mobile,Blog,Blog,No,Yes
+S0452,U0094,15,490,Referral,Desktop,Pricing,Products,No,Yes
+S0453,U0453,4,123,Social Media,Desktop,Products,Blog,No,No
+S0454,U0204,3,758,Google,Desktop,Home,About,No,No
+S0455,U0218,3,370,Direct,Mobile,Products,Products,No,Yes
+S0456,U0474,4,350,Direct,Mobile,Products,About,No,No
+S0457,U0432,11,779,Referral,Tablet,Home,Checkout,No,No
+S0458,U0341,1,770,Referral,Mobile,Blog,Products,Yes,No
+S0459,U0551,14,978,Referral,Desktop,Home,Checkout,No,No
+S0460,U0612,11,458,Google,Desktop,Products,Checkout,No,No
+S0461,U0289,13,844,Google,Desktop,Products,Blog,No,No
+S0462,U0254,11,320,Referral,Mobile,Blog,About,No,Yes
+S0463,U0357,2,271,Social Media,Mobile,Home,Checkout,No,No
+S0464,U0023,9,415,Direct,Desktop,Products,About,No,No
+S0465,U0522,10,152,Direct,Desktop,Pricing,About,No,No
+S0466,U0100,2,351,Google,Tablet,Products,Products,No,Yes
+S0467,U0180,5,1134,Direct,Mobile,Products,Pricing,No,No
+S0468,U0223,9,253,Social Media,Mobile,Blog,Blog,No,No
+S0469,U0659,9,499,Direct,Tablet,Pricing,Checkout,No,Yes
+S0470,U0442,8,21,Google,Desktop,Products,About,No,No
+S0471,U0608,1,570,Google,Desktop,Products,Contact,Yes,No
+S0472,U0325,1,51,Social Media,Mobile,Pricing,Pricing,Yes,No
+S0473,U0516,9,687,Social Media,Desktop,Home,Checkout,No,Yes
+S0474,U0016,13,603,Direct,Desktop,Home,Contact,No,Yes
+S0475,U0336,11,1191,Direct,Desktop,Products,Blog,No,No
+S0476,U0258,8,143,Google,Mobile,Products,Blog,No,No
+S0477,U0497,10,1100,Social Media,Mobile,Home,About,No,No
+S0478,U0160,9,1040,Social Media,Desktop,Blog,About,No,No
+S0479,U0475,7,957,Social Media,Mobile,Pricing,Checkout,No,No
+S0480,U0664,3,82,Direct,Mobile,Pricing,Products,No,No
+S0481,U0690,3,408,Social Media,Tablet,Blog,Pricing,No,No
+S0482,U0675,2,587,Google,Mobile,Blog,Checkout,No,No
+S0483,U0380,5,868,Google,Desktop,Blog,Pricing,No,No
+S0484,U0545,12,139,Direct,Mobile,Blog,About,No,No
+S0485,U0691,12,940,Referral,Desktop,Blog,Blog,No,No
+S0486,U0427,3,275,Direct,Tablet,Blog,About,No,No
+S0487,U0613,14,802,Referral,Mobile,Pricing,Blog,No,No
+S0488,U0268,6,262,Social Media,Mobile,Blog,Checkout,No,No
+S0489,U0577,2,831,Direct,Mobile,Home,Blog,No,No
+S0490,U0417,12,173,Google,Mobile,Blog,About,No,No
+S0491,U0168,3,104,Social Media,Desktop,Blog,Home,No,No
+S0492,U0043,5,842,Google,Tablet,Pricing,Pricing,No,No
+S0493,U0556,12,1143,Social Media,Mobile,Pricing,Contact,No,Yes
+S0494,U0285,11,345,Direct,Mobile,Blog,Blog,No,No
+S0495,U0397,11,831,Referral,Mobile,Pricing,Blog,No,No
+S0496,U0012,1,247,Social Media,Desktop,Products,Home,Yes,No
+S0497,U0607,13,390,Referral,Mobile,Pricing,Checkout,No,Yes
+S0498,U0302,1,908,Social Media,Desktop,Pricing,Checkout,Yes,Yes
+S0499,U0253,10,492,Google,Desktop,Pricing,Checkout,No,No
+S0500,U0499,9,911,Google,Desktop,Pricing,Contact,No,Yes
+S0501,U0035,7,1058,Social Media,Mobile,Home,Products,No,Yes
+S0502,U0090,1,1150,Referral,Desktop,Home,Home,Yes,No
+S0503,U0605,15,491,Direct,Mobile,Home,Contact,No,Yes
+S0504,U0602,12,926,Direct,Mobile,Blog,Home,No,No
+S0505,U0418,14,1003,Google,Desktop,Blog,Blog,No,No
+S0506,U0115,8,973,Direct,Desktop,Products,Pricing,No,Yes
+S0507,U0617,3,546,Google,Mobile,Home,Home,No,No
+S0508,U0196,8,1112,Direct,Mobile,Blog,Products,No,Yes
+S0509,U0501,15,1045,Social Media,Mobile,Pricing,About,No,Yes
+S0510,U0626,5,137,Google,Mobile,Pricing,Contact,No,No
+S0511,U0493,1,101,Google,Mobile,Home,Home,Yes,No
+S0512,U0075,7,552,Social Media,Mobile,Products,Home,No,Yes
+S0513,U0413,5,855,Google,Mobile,Products,Products,No,No
+S0514,U0376,6,998,Direct,Desktop,Pricing,Pricing,No,No
+S0515,U0420,6,456,Direct,Desktop,Products,Home,No,No
+S0516,U0277,8,399,Google,Desktop,Home,Home,No,No
+S0517,U0676,9,681,Direct,Mobile,Pricing,Pricing,No,No
+S0518,U0394,2,52,Referral,Tablet,Blog,Products,No,No
+S0519,U0457,9,263,Google,Desktop,Blog,Contact,No,Yes
+S0520,U0192,12,1163,Social Media,Desktop,Products,Contact,No,Yes
+S0521,U0689,15,1093,Referral,Desktop,Pricing,Home,No,Yes
+S0522,U0099,11,672,Google,Tablet,Pricing,Pricing,No,No
+S0523,U0548,10,476,Social Media,Mobile,Blog,Home,No,Yes
+S0524,U0096,9,296,Direct,Mobile,Pricing,Checkout,No,Yes
+S0525,U0664,13,1020,Social Media,Desktop,Pricing,About,No,No
+S0526,U0663,10,787,Referral,Desktop,Pricing,Contact,No,No
+S0527,U0190,15,354,Direct,Desktop,Products,Checkout,No,Yes
+S0528,U0037,10,651,Google,Mobile,Pricing,Blog,No,No
+S0529,U0369,7,391,Direct,Mobile,Home,About,No,No
+S0530,U0695,1,699,Google,Mobile,Products,Home,Yes,No
+S0531,U0525,7,1089,Google,Tablet,Pricing,Products,No,No
+S0532,U0279,10,466,Social Media,Desktop,Pricing,Contact,No,No
+S0533,U0217,5,992,Social Media,Mobile,Home,Blog,No,No
+S0534,U0273,6,92,Social Media,Mobile,Products,About,No,No
+S0535,U0062,10,1132,Referral,Mobile,Blog,Contact,No,No
+S0536,U0596,7,158,Referral,Desktop,Blog,Pricing,No,No
+S0537,U0342,14,1189,Social Media,Desktop,Products,Products,No,Yes
+S0538,U0397,15,199,Referral,Desktop,Pricing,About,No,No
+S0539,U0699,5,892,Direct,Mobile,Pricing,Pricing,No,No
+S0540,U0019,7,272,Direct,Desktop,Blog,Checkout,No,Yes
+S0541,U0177,9,1113,Referral,Mobile,Blog,Home,No,Yes
+S0542,U0612,3,409,Referral,Desktop,Blog,Pricing,No,No
+S0543,U0396,8,773,Direct,Mobile,Home,About,No,No
+S0544,U0445,2,618,Google,Mobile,Blog,About,No,No
+S0545,U0233,11,794,Direct,Desktop,Home,Checkout,No,Yes
+S0546,U0076,7,110,Direct,Tablet,Products,Home,No,No
+S0547,U0265,13,829,Referral,Mobile,Pricing,Pricing,No,No
+S0548,U0455,2,829,Direct,Desktop,Blog,Pricing,No,Yes
+S0549,U0384,15,429,Referral,Mobile,Pricing,Home,No,No
+S0550,U0564,14,133,Referral,Mobile,Pricing,Pricing,No,No
+S0551,U0506,4,431,Social Media,Mobile,Blog,Contact,No,No
+S0552,U0367,7,1096,Direct,Mobile,Blog,Home,No,No
+S0553,U0144,3,777,Google,Mobile,Products,Products,No,Yes
+S0554,U0069,2,492,Social Media,Mobile,Home,About,No,No
+S0555,U0099,11,528,Referral,Mobile,Home,Products,No,No
+S0556,U0396,10,164,Referral,Tablet,Pricing,Contact,No,Yes
+S0557,U0025,7,101,Google,Mobile,Blog,Checkout,No,No
+S0558,U0469,1,991,Referral,Desktop,Products,Contact,Yes,No
+S0559,U0484,14,464,Direct,Mobile,Products,Blog,No,Yes
+S0560,U0565,15,607,Social Media,Desktop,Products,Blog,No,No
+S0561,U0151,8,519,Referral,Mobile,Products,Blog,No,Yes
+S0562,U0144,3,395,Referral,Mobile,Products,Home,No,No
+S0563,U0569,12,414,Google,Mobile,Home,Pricing,No,No
+S0564,U0039,12,255,Direct,Mobile,Home,Contact,No,No
+S0565,U0109,13,751,Referral,Mobile,Home,Products,No,Yes
+S0566,U0693,2,670,Google,Desktop,Blog,Checkout,No,No
+S0567,U0042,3,659,Referral,Desktop,Pricing,Products,No,No
+S0568,U0186,5,910,Google,Desktop,Products,Products,No,No
+S0569,U0398,11,74,Google,Desktop,Blog,Products,No,No
+S0570,U0223,8,1046,Direct,Mobile,Products,Checkout,No,No
+S0571,U0634,10,222,Referral,Mobile,Home,Blog,No,No
+S0572,U0133,7,251,Direct,Mobile,Blog,Products,No,No
+S0573,U0163,7,502,Google,Mobile,Home,Checkout,No,No
+S0574,U0215,12,347,Social Media,Mobile,Products,Checkout,No,Yes
+S0575,U0235,7,182,Referral,Mobile,Products,Pricing,No,No
+S0576,U0658,15,681,Social Media,Mobile,Pricing,Checkout,No,No
+S0577,U0588,8,173,Referral,Mobile,Products,Blog,No,No
+S0578,U0009,1,474,Direct,Desktop,Home,Products,Yes,No
+S0579,U0074,4,1004,Direct,Desktop,Products,Checkout,No,No
+S0580,U0492,13,506,Direct,Mobile,Pricing,Home,No,No
+S0581,U0253,6,709,Direct,Tablet,Pricing,Checkout,No,Yes
+S0582,U0230,9,404,Direct,Tablet,Home,About,No,Yes
+S0583,U0519,13,712,Social Media,Mobile,Blog,About,No,No
+S0584,U0174,2,317,Direct,Mobile,Products,About,No,No
+S0585,U0653,1,192,Google,Mobile,Pricing,Checkout,Yes,No
+S0586,U0168,13,638,Google,Tablet,Products,Blog,No,Yes
+S0587,U0170,10,519,Social Media,Desktop,Products,Products,No,Yes
+S0588,U0393,12,555,Referral,Mobile,Blog,Contact,No,No
+S0589,U0634,14,633,Google,Mobile,Pricing,Contact,No,Yes
+S0590,U0194,2,603,Referral,Desktop,Products,Contact,No,No
+S0591,U0517,7,753,Social Media,Mobile,Pricing,Blog,No,No
+S0592,U0029,3,563,Referral,Mobile,Home,Pricing,No,No
+S0593,U0165,10,30,Referral,Desktop,Home,Home,No,No
+S0594,U0422,2,563,Referral,Desktop,Products,Home,No,No
+S0595,U0339,14,406,Referral,Desktop,Pricing,About,No,Yes
+S0596,U0648,11,634,Social Media,Desktop,Products,About,No,No
+S0597,U0496,7,114,Google,Desktop,Pricing,Checkout,No,No
+S0598,U0365,13,201,Direct,Mobile,Pricing,Contact,No,No
+S0599,U0342,13,26,Referral,Desktop,Blog,Checkout,No,Yes
+S0600,U0500,2,1153,Google,Mobile,Blog,Contact,No,Yes
+S0601,U0657,3,402,Google,Desktop,Blog,About,No,Yes
+S0602,U0511,11,434,Social Media,Mobile,Products,Products,No,No
+S0603,U0327,7,138,Google,Desktop,Blog,Pricing,No,No
+S0604,U0217,14,1163,Social Media,Mobile,Blog,Checkout,No,Yes
+S0605,U0301,4,581,Referral,Mobile,Home,Pricing,No,No
+S0606,U0132,13,38,Referral,Mobile,Pricing,Pricing,No,Yes
+S0607,U0070,14,1130,Direct,Mobile,Pricing,Pricing,No,Yes
+S0608,U0252,1,1043,Direct,Desktop,Blog,About,Yes,No
+S0609,U0415,13,251,Direct,Desktop,Pricing,Home,No,Yes
+S0610,U0445,14,241,Google,Mobile,Home,About,No,Yes
+S0611,U0182,5,798,Referral,Mobile,Home,Pricing,No,No
+S0612,U0167,12,724,Social Media,Mobile,Blog,About,No,No
+S0613,U0091,9,768,Direct,Mobile,Home,Pricing,No,Yes
+S0614,U0531,8,811,Social Media,Mobile,Pricing,Blog,No,No
+S0615,U0039,12,785,Social Media,Desktop,Products,Contact,No,No
+S0616,U0126,15,735,Direct,Mobile,Pricing,Home,No,No
+S0617,U0451,9,209,Referral,Mobile,Products,Blog,No,Yes
+S0618,U0173,10,954,Direct,Mobile,Blog,Products,No,Yes
+S0619,U0653,14,88,Social Media,Mobile,Products,About,No,Yes
+S0620,U0220,9,965,Direct,Mobile,Home,Products,No,Yes
+S0621,U0638,15,865,Social Media,Desktop,Pricing,Checkout,No,Yes
+S0622,U0058,7,476,Social Media,Mobile,Products,About,No,No
+S0623,U0660,4,590,Direct,Mobile,Pricing,Contact,No,No
+S0624,U0476,5,949,Google,Mobile,Blog,Blog,No,No
+S0625,U0456,1,458,Direct,Mobile,Blog,Contact,Yes,No
+S0626,U0361,14,96,Google,Mobile,Home,Checkout,No,Yes
+S0627,U0001,1,110,Social Media,Tablet,Blog,Pricing,Yes,No
+S0628,U0387,3,1041,Social Media,Desktop,Products,Contact,No,No
+S0629,U0348,13,854,Google,Desktop,Blog,Contact,No,No
+S0630,U0190,14,96,Social Media,Mobile,Home,Pricing,No,No
+S0631,U0505,8,52,Google,Mobile,Pricing,About,No,No
+S0632,U0191,14,417,Google,Mobile,Pricing,Pricing,No,No
+S0633,U0508,2,673,Social Media,Desktop,Blog,Blog,No,No
+S0634,U0369,4,1050,Referral,Desktop,Products,Contact,No,No
+S0635,U0409,2,157,Google,Mobile,Home,Pricing,No,No
+S0636,U0117,14,286,Direct,Mobile,Products,Checkout,No,No
+S0637,U0134,5,241,Direct,Mobile,Home,Checkout,No,Yes
+S0638,U0058,9,375,Social Media,Desktop,Blog,Contact,No,No
+S0639,U0556,1,445,Referral,Desktop,Home,Blog,Yes,Yes
+S0640,U0685,5,408,Social Media,Mobile,Home,Products,No,No
+S0641,U0672,14,508,Referral,Mobile,Blog,Blog,No,No
+S0642,U0173,15,549,Google,Desktop,Products,Home,No,Yes
+S0643,U0149,9,572,Google,Mobile,Blog,Home,No,No
+S0644,U0080,15,451,Google,Mobile,Home,Home,No,Yes
+S0645,U0213,1,782,Google,Mobile,Blog,Contact,Yes,No
+S0646,U0203,9,359,Direct,Desktop,Home,Checkout,No,No
+S0647,U0229,8,529,Direct,Mobile,Blog,About,No,No
+S0648,U0676,4,147,Social Media,Mobile,Pricing,Checkout,No,No
+S0649,U0227,12,1001,Referral,Desktop,Pricing,About,No,No
+S0650,U0659,11,377,Google,Mobile,Blog,About,No,No
+S0651,U0532,10,369,Google,Mobile,Products,Checkout,No,No
+S0652,U0441,5,930,Referral,Mobile,Home,Contact,No,No
+S0653,U0402,13,338,Referral,Mobile,Pricing,Blog,No,Yes
+S0654,U0047,5,971,Social Media,Desktop,Products,About,No,Yes
+S0655,U0233,11,472,Referral,Mobile,Home,Products,No,Yes
+S0656,U0305,12,955,Google,Mobile,Pricing,Checkout,No,Yes
+S0657,U0526,6,972,Google,Desktop,Pricing,Checkout,No,No
+S0658,U0143,7,845,Google,Desktop,Blog,Home,No,No
+S0659,U0415,8,178,Google,Desktop,Home,Blog,No,No
+S0660,U0513,15,226,Google,Mobile,Products,Home,No,Yes
+S0661,U0373,14,387,Social Media,Mobile,Products,Checkout,No,Yes
+S0662,U0566,8,128,Google,Desktop,Products,Checkout,No,No
+S0663,U0259,11,199,Social Media,Mobile,Home,About,No,No
+S0664,U0656,14,776,Google,Desktop,Products,Blog,No,No
+S0665,U0471,13,379,Direct,Desktop,Products,Pricing,No,No
+S0666,U0012,2,158,Direct,Desktop,Products,Products,No,No
+S0667,U0330,9,661,Direct,Mobile,Blog,About,No,No
+S0668,U0358,7,779,Direct,Mobile,Blog,Checkout,No,No
+S0669,U0408,4,383,Social Media,Desktop,Home,About,No,No
+S0670,U0668,4,790,Social Media,Mobile,Home,Products,No,No
+S0671,U0373,11,169,Referral,Mobile,Products,Checkout,No,Yes
+S0672,U0008,8,360,Google,Desktop,Blog,Products,No,No
+S0673,U0122,4,901,Direct,Desktop,Pricing,Pricing,No,No
+S0674,U0348,13,532,Social Media,Mobile,Pricing,About,No,No
+S0675,U0676,15,531,Google,Mobile,Products,Contact,No,Yes
+S0676,U0090,6,792,Google,Mobile,Products,About,No,No
+S0677,U0648,5,282,Social Media,Desktop,Blog,Home,No,No
+S0678,U0698,3,945,Direct,Tablet,Blog,Blog,No,No
+S0679,U0316,13,192,Referral,Mobile,Blog,Blog,No,No
+S0680,U0178,14,497,Google,Mobile,Home,Home,No,Yes
+S0681,U0540,10,855,Referral,Desktop,Home,Checkout,No,Yes
+S0682,U0041,11,133,Direct,Mobile,Products,Blog,No,Yes
+S0683,U0502,2,994,Direct,Mobile,Home,Products,No,Yes
+S0684,U0145,9,799,Referral,Tablet,Blog,Blog,No,No
+S0685,U0201,10,423,Direct,Mobile,Blog,Blog,No,Yes
+S0686,U0461,9,695,Google,Desktop,Home,Home,No,Yes
+S0687,U0558,1,122,Referral,Mobile,Pricing,Checkout,Yes,No
+S0688,U0547,10,897,Direct,Mobile,Products,Pricing,No,Yes
+S0689,U0253,3,131,Referral,Desktop,Pricing,Blog,No,Yes
+S0690,U0390,8,48,Google,Mobile,Products,Contact,No,No
+S0691,U0594,6,506,Direct,Tablet,Pricing,Blog,No,Yes
+S0692,U0256,5,789,Google,Desktop,Home,Pricing,No,No
+S0693,U0450,5,952,Direct,Mobile,Products,Home,No,No
+S0694,U0010,6,158,Social Media,Mobile,Products,Pricing,No,Yes
+S0695,U0242,15,1031,Direct,Mobile,Products,Home,No,No
+S0696,U0251,7,670,Referral,Mobile,Blog,Products,No,Yes
+S0697,U0005,1,311,Direct,Mobile,Blog,Home,Yes,No
+S0698,U0119,9,247,Google,Mobile,Pricing,Products,No,Yes
+S0699,U0374,3,656,Google,Mobile,Home,Products,No,No
+S0700,U0065,4,672,Direct,Desktop,Blog,Home,No,No
+S0701,U0146,10,245,Referral,Desktop,Products,Contact,No,No
+S0702,U0224,1,212,Social Media,Desktop,Blog,About,Yes,No
+S0703,U0239,13,265,Referral,Mobile,Home,Home,No,No
+S0704,U0177,11,607,Social Media,Mobile,Blog,Blog,No,Yes
+S0705,U0282,10,671,Google,Desktop,Products,Contact,No,No
+S0706,U0063,3,244,Referral,Mobile,Pricing,Contact,No,No
+S0707,U0217,2,543,Social Media,Mobile,Products,Blog,No,No
+S0708,U0689,2,869,Direct,Desktop,Home,About,No,No
+S0709,U0461,14,779,Google,Desktop,Pricing,Contact,No,Yes
+S0710,U0610,1,550,Direct,Mobile,Blog,Products,Yes,No
+S0711,U0105,8,222,Google,Mobile,Blog,About,No,No
+S0712,U0099,3,472,Referral,Desktop,Blog,Checkout,No,Yes
+S0713,U0511,3,445,Referral,Desktop,Pricing,Blog,No,No
+S0714,U0385,6,292,Google,Desktop,Products,About,No,No
+S0715,U0405,13,97,Google,Desktop,Pricing,Home,No,No
+S0716,U0518,8,1077,Google,Desktop,Pricing,About,No,Yes
+S0717,U0476,13,470,Referral,Mobile,Home,Products,No,No
+S0718,U0645,15,287,Social Media,Mobile,Pricing,Home,No,No
+S0719,U0437,9,430,Direct,Desktop,Blog,Pricing,No,No
+S0720,U0023,9,705,Direct,Desktop,Products,Blog,No,No
+S0721,U0565,4,524,Referral,Desktop,Products,Blog,No,Yes
+S0722,U0677,14,712,Direct,Mobile,Products,About,No,Yes
+S0723,U0458,5,28,Google,Mobile,Blog,Contact,No,No
+S0724,U0083,2,32,Social Media,Desktop,Blog,Home,No,No
+S0725,U0145,11,422,Direct,Desktop,Blog,Pricing,No,Yes
+S0726,U0085,9,1063,Social Media,Tablet,Blog,Home,No,No
+S0727,U0078,8,117,Google,Desktop,Blog,Blog,No,No
+S0728,U0457,3,1161,Direct,Desktop,Pricing,Home,No,No
+S0729,U0001,11,1144,Referral,Desktop,Blog,Pricing,No,No
+S0730,U0051,12,145,Social Media,Desktop,Blog,Contact,No,No
+S0731,U0685,13,371,Google,Desktop,Blog,About,No,Yes
+S0732,U0446,9,138,Social Media,Desktop,Blog,Products,No,No
+S0733,U0449,3,524,Direct,Mobile,Products,Home,No,No
+S0734,U0488,9,458,Direct,Mobile,Blog,Products,No,Yes
+S0735,U0034,2,1137,Referral,Desktop,Pricing,Blog,No,No
+S0736,U0348,12,883,Google,Mobile,Pricing,About,No,Yes
+S0737,U0095,10,482,Google,Mobile,Pricing,Checkout,No,Yes
+S0738,U0072,9,1043,Referral,Mobile,Home,About,No,Yes
+S0739,U0551,15,311,Referral,Mobile,Products,Home,No,No
+S0740,U0154,8,240,Google,Mobile,Blog,Contact,No,Yes
+S0741,U0250,9,932,Social Media,Mobile,Home,About,No,No
+S0742,U0674,5,1099,Social Media,Tablet,Blog,Home,No,Yes
+S0743,U0438,11,946,Referral,Mobile,Home,Home,No,No
+S0744,U0118,11,121,Social Media,Mobile,Home,Products,No,No
+S0745,U0306,2,1046,Google,Mobile,Pricing,About,No,Yes
+S0746,U0268,8,509,Direct,Desktop,Pricing,Home,No,No
+S0747,U0054,12,941,Direct,Mobile,Home,Products,No,No
+S0748,U0236,15,607,Social Media,Desktop,Pricing,Pricing,No,No
+S0749,U0389,6,243,Referral,Desktop,Home,Checkout,No,No
+S0750,U0401,8,611,Referral,Desktop,Products,Products,No,No
+S0751,U0624,11,323,Referral,Mobile,Pricing,Products,No,No
+S0752,U0303,5,575,Referral,Desktop,Pricing,Home,No,No
+S0753,U0207,10,1045,Referral,Mobile,Pricing,Blog,No,Yes
+S0754,U0229,2,218,Social Media,Tablet,Products,Blog,No,No
+S0755,U0578,6,1047,Direct,Desktop,Home,Contact,No,No
+S0756,U0075,5,1053,Direct,Mobile,Blog,Blog,No,No
+S0757,U0435,12,596,Social Media,Mobile,Pricing,Products,No,Yes
+S0758,U0103,13,1024,Referral,Mobile,Home,Contact,No,No
+S0759,U0422,12,1103,Social Media,Desktop,Products,Home,No,No
+S0760,U0306,5,1134,Direct,Mobile,Blog,About,No,No
+S0761,U0098,13,707,Google,Desktop,Pricing,Checkout,No,No
+S0762,U0335,1,141,Social Media,Mobile,Products,Checkout,Yes,No
+S0763,U0435,2,1165,Referral,Desktop,Products,Products,No,No
+S0764,U0447,8,1053,Direct,Desktop,Blog,Products,No,No
+S0765,U0308,13,545,Direct,Desktop,Home,Contact,No,Yes
+S0766,U0249,14,1023,Direct,Desktop,Pricing,Home,No,No
+S0767,U0166,13,236,Direct,Mobile,Pricing,Pricing,No,No
+S0768,U0481,3,1187,Referral,Mobile,Home,Products,No,Yes
+S0769,U0335,10,831,Google,Desktop,Home,Pricing,No,Yes
+S0770,U0542,3,880,Direct,Mobile,Home,Pricing,No,No
+S0771,U0106,8,414,Social Media,Mobile,Blog,Blog,No,Yes
+S0772,U0563,8,211,Google,Mobile,Blog,Home,No,No
+S0773,U0081,2,47,Direct,Mobile,Pricing,Checkout,No,No
+S0774,U0133,8,951,Google,Mobile,Blog,Checkout,No,Yes
+S0775,U0138,11,197,Social Media,Desktop,Products,Pricing,No,No
+S0776,U0184,13,1090,Direct,Mobile,Pricing,Checkout,No,Yes
+S0777,U0401,13,950,Social Media,Desktop,Blog,Home,No,No
+S0778,U0330,1,1053,Referral,Mobile,Home,Blog,Yes,No
+S0779,U0508,6,282,Direct,Desktop,Products,Home,No,Yes
+S0780,U0069,8,1152,Direct,Mobile,Home,Products,No,No
+S0781,U0546,3,592,Direct,Desktop,Pricing,Pricing,No,No
+S0782,U0053,8,525,Direct,Desktop,Home,Home,No,No
+S0783,U0450,12,535,Referral,Mobile,Blog,Checkout,No,No
+S0784,U0205,1,345,Direct,Tablet,Blog,About,Yes,No
+S0785,U0126,11,707,Google,Tablet,Pricing,Home,No,No
+S0786,U0043,11,1088,Direct,Desktop,Home,Pricing,No,Yes
+S0787,U0111,9,509,Referral,Desktop,Pricing,Blog,No,No
+S0788,U0663,13,909,Direct,Mobile,Home,Checkout,No,Yes
+S0789,U0183,11,775,Google,Desktop,Products,Blog,No,Yes
+S0790,U0095,13,545,Referral,Mobile,Blog,Pricing,No,No
+S0791,U0374,9,171,Referral,Mobile,Pricing,Checkout,No,Yes
+S0792,U0520,5,603,Google,Tablet,Products,Products,No,No
+S0793,U0360,10,168,Google,Mobile,Products,Checkout,No,Yes
+S0794,U0696,4,69,Google,Desktop,Pricing,Products,No,No
+S0795,U0281,15,924,Google,Desktop,Pricing,Blog,No,Yes
+S0796,U0195,11,220,Google,Desktop,Products,Blog,No,Yes
+S0797,U0195,6,415,Referral,Tablet,Home,Pricing,No,No
+S0798,U0667,12,673,Referral,Mobile,Products,Products,No,No
+S0799,U0093,7,1142,Direct,Mobile,Pricing,Blog,No,No
+S0800,U0672,5,1109,Direct,Mobile,Products,Products,No,No
+S0801,U0061,11,551,Social Media,Mobile,Home,Blog,No,Yes
+S0802,U0634,13,1007,Direct,Mobile,Blog,Checkout,No,No
+S0803,U0051,10,1150,Direct,Mobile,Blog,Home,No,No
+S0804,U0403,9,936,Google,Desktop,Products,About,No,Yes
+S0805,U0005,3,877,Google,Desktop,Home,Checkout,No,No
+S0806,U0466,15,28,Direct,Mobile,Blog,Contact,No,No
+S0807,U0604,7,441,Social Media,Desktop,Products,Home,No,No
+S0808,U0682,10,749,Google,Mobile,Products,Contact,No,No
+S0809,U0534,10,192,Direct,Mobile,Home,Blog,No,No
+S0810,U0405,11,122,Direct,Desktop,Pricing,About,No,Yes
+S0811,U0513,5,490,Referral,Desktop,Products,About,No,Yes
+S0812,U0645,14,1179,Social Media,Desktop,Pricing,Blog,No,No
+S0813,U0233,7,840,Referral,Mobile,Pricing,Blog,No,No
+S0814,U0524,15,1146,Social Media,Desktop,Blog,Products,No,Yes
+S0815,U0346,2,772,Google,Desktop,Pricing,Blog,No,No
+S0816,U0046,4,485,Social Media,Desktop,Home,Pricing,No,No
+S0817,U0546,2,772,Direct,Desktop,Blog,Blog,No,No
+S0818,U0078,14,980,Direct,Desktop,Blog,Pricing,No,Yes
+S0819,U0073,13,1029,Social Media,Desktop,Blog,Blog,No,Yes
+S0820,U0249,13,1151,Social Media,Desktop,Products,Products,No,No
+S0821,U0047,12,170,Social Media,Tablet,Products,Pricing,No,No
+S0822,U0121,7,410,Referral,Desktop,Pricing,Home,No,Yes
+S0823,U0214,2,207,Social Media,Mobile,Blog,Pricing,No,No
+S0824,U0239,13,669,Google,Desktop,Blog,Checkout,No,No
+S0825,U0056,14,1080,Referral,Mobile,Home,Products,No,No
+S0826,U0350,11,408,Referral,Mobile,Pricing,Contact,No,Yes
+S0827,U0107,1,87,Social Media,Desktop,Home,Pricing,Yes,No
+S0828,U0048,9,133,Google,Tablet,Pricing,Checkout,No,No
+S0829,U0573,1,84,Referral,Tablet,Pricing,Checkout,Yes,No
+S0830,U0337,8,146,Direct,Mobile,Products,Checkout,No,Yes
+S0831,U0026,15,611,Referral,Mobile,Products,Blog,No,No
+S0832,U0257,2,846,Social Media,Mobile,Home,Checkout,No,Yes
+S0833,U0008,12,509,Google,Tablet,Pricing,Blog,No,No
+S0834,U0625,8,147,Social Media,Tablet,Blog,Contact,No,No
+S0835,U0253,13,59,Direct,Desktop,Products,Products,No,Yes
+S0836,U0692,3,982,Direct,Desktop,Blog,About,No,No
+S0837,U0303,6,263,Direct,Desktop,Home,Blog,No,Yes
+S0838,U0639,3,719,Social Media,Desktop,Products,Checkout,No,No
+S0839,U0056,14,572,Referral,Mobile,Products,Checkout,No,No
+S0840,U0526,7,766,Social Media,Mobile,Pricing,Home,No,No
+S0841,U0474,10,556,Google,Desktop,Home,Checkout,No,No
+S0842,U0028,9,931,Referral,Desktop,Pricing,Products,No,No
+S0843,U0078,2,590,Direct,Mobile,Products,Pricing,No,No
+S0844,U0216,15,58,Social Media,Tablet,Home,Pricing,No,Yes
+S0845,U0386,12,926,Direct,Mobile,Products,Checkout,No,No
+S0846,U0365,12,1107,Direct,Mobile,Home,Home,No,No
+S0847,U0666,15,713,Google,Desktop,Products,Blog,No,Yes
+S0848,U0526,14,270,Referral,Desktop,Blog,Products,No,No
+S0849,U0699,5,365,Google,Desktop,Blog,Home,No,No
+S0850,U0312,13,647,Google,Mobile,Pricing,Blog,No,No
+S0851,U0007,6,752,Google,Mobile,Blog,Products,No,Yes
+S0852,U0003,4,1019,Direct,Desktop,Products,Checkout,No,No
+S0853,U0623,4,940,Google,Desktop,Products,Pricing,No,No
+S0854,U0363,4,650,Google,Mobile,Blog,Products,No,No
+S0855,U0508,2,801,Referral,Desktop,Pricing,Checkout,No,No
+S0856,U0274,4,621,Referral,Mobile,Blog,Contact,No,No
+S0857,U0506,11,818,Google,Desktop,Home,About,No,No
+S0858,U0015,1,695,Referral,Desktop,Home,Products,Yes,No
+S0859,U0192,12,197,Referral,Mobile,Home,About,No,Yes
+S0860,U0631,6,994,Google,Mobile,Blog,Products,No,No
+S0861,U0485,1,557,Direct,Desktop,Blog,About,Yes,No
+S0862,U0028,10,734,Google,Desktop,Blog,Contact,No,No
+S0863,U0039,6,935,Referral,Desktop,Home,Pricing,No,No
+S0864,U0273,1,885,Direct,Desktop,Pricing,Blog,Yes,No
+S0865,U0231,6,627,Social Media,Desktop,Products,About,No,No
+S0866,U0086,10,423,Direct,Tablet,Blog,Contact,No,No
+S0867,U0474,8,912,Referral,Mobile,Pricing,About,No,Yes
+S0868,U0126,11,172,Direct,Mobile,Products,Pricing,No,No
+S0869,U0537,2,279,Google,Mobile,Products,About,No,No
+S0870,U0145,2,641,Social Media,Mobile,Products,Contact,No,No
+S0871,U0525,14,915,Social Media,Desktop,Pricing,Checkout,No,No
+S0872,U0212,15,214,Social Media,Mobile,Pricing,Contact,No,Yes
+S0873,U0025,13,591,Referral,Tablet,Home,Home,No,No
+S0874,U0580,12,850,Referral,Desktop,Pricing,Pricing,No,No
+S0875,U0394,4,605,Social Media,Desktop,Pricing,Checkout,No,Yes
+S0876,U0067,11,259,Direct,Mobile,Pricing,Home,No,No
+S0877,U0233,3,884,Social Media,Mobile,Products,Pricing,No,No
+S0878,U0109,4,205,Direct,Mobile,Blog,Checkout,No,No
+S0879,U0146,13,699,Direct,Mobile,Home,About,No,No
+S0880,U0111,12,1103,Referral,Mobile,Blog,Checkout,No,No
+S0881,U0228,7,648,Direct,Desktop,Blog,Contact,No,No
+S0882,U0111,13,681,Social Media,Desktop,Pricing,Home,No,No
+S0883,U0470,11,1181,Referral,Desktop,Home,About,No,No
+S0884,U0034,1,953,Google,Desktop,Blog,Contact,Yes,No
+S0885,U0623,6,208,Google,Mobile,Blog,Pricing,No,No
+S0886,U0369,15,501,Referral,Desktop,Home,Checkout,No,No
+S0887,U0595,15,905,Social Media,Desktop,Pricing,Contact,No,No
+S0888,U0554,3,151,Google,Mobile,Blog,About,No,No
+S0889,U0425,11,174,Google,Desktop,Products,Home,No,No
+S0890,U0613,10,323,Direct,Mobile,Blog,Home,No,No
+S0891,U0518,7,30,Direct,Desktop,Products,Checkout,No,Yes
+S0892,U0692,10,1115,Social Media,Tablet,Pricing,Contact,No,Yes
+S0893,U0282,2,1164,Referral,Mobile,Blog,About,No,No
+S0894,U0320,14,993,Social Media,Desktop,Home,Products,No,Yes
+S0895,U0443,2,314,Referral,Desktop,Home,Pricing,No,Yes
+S0896,U0315,13,380,Google,Tablet,Blog,Pricing,No,Yes
+S0897,U0377,4,862,Direct,Mobile,Pricing,About,No,No
+S0898,U0289,1,393,Social Media,Desktop,Pricing,Products,Yes,No
+S0899,U0437,3,454,Social Media,Mobile,Home,Home,No,No
+S0900,U0662,13,434,Referral,Mobile,Blog,Checkout,No,No
+S0901,U0277,9,170,Referral,Mobile,Pricing,Blog,No,Yes
+S0902,U0582,7,638,Social Media,Tablet,Home,Blog,No,No
+S0903,U0503,15,904,Referral,Desktop,Products,Checkout,No,No
+S0904,U0624,7,499,Social Media,Desktop,Blog,About,No,No
+S0905,U0516,13,1026,Social Media,Tablet,Products,Products,No,Yes
+S0906,U0350,13,336,Social Media,Mobile,Products,Products,No,Yes
+S0907,U0446,11,607,Google,Mobile,Pricing,Pricing,No,Yes
+S0908,U0350,4,1024,Referral,Mobile,Pricing,Home,No,No
+S0909,U0607,2,298,Direct,Mobile,Pricing,Contact,No,No
+S0910,U0664,15,602,Direct,Mobile,Blog,Products,No,No
+S0911,U0137,14,582,Referral,Mobile,Products,Checkout,No,No
+S0912,U0243,4,37,Social Media,Mobile,Blog,Contact,No,No
+S0913,U0543,6,963,Direct,Mobile,Pricing,Blog,No,No
+S0914,U0040,11,52,Direct,Mobile,Products,Contact,No,Yes
+S0915,U0229,11,432,Referral,Mobile,Blog,Home,No,No
+S0916,U0548,3,186,Direct,Tablet,Blog,Checkout,No,No
+S0917,U0223,1,538,Social Media,Desktop,Home,Home,Yes,No
+S0918,U0006,14,975,Referral,Tablet,Blog,Contact,No,No
+S0919,U0322,12,207,Social Media,Mobile,Pricing,About,No,No
+S0920,U0468,8,619,Direct,Mobile,Blog,Products,No,No
+S0921,U0075,12,851,Direct,Desktop,Products,Checkout,No,No
+S0922,U0004,13,862,Social Media,Mobile,Blog,About,No,No
+S0923,U0646,5,31,Google,Mobile,Home,Contact,No,No
+S0924,U0118,15,1145,Direct,Mobile,Products,Products,No,Yes
+S0925,U0606,5,1090,Google,Mobile,Products,Pricing,No,Yes
+S0926,U0504,11,1099,Direct,Mobile,Home,About,No,Yes
+S0927,U0574,4,851,Google,Mobile,Pricing,About,No,No
+S0928,U0441,6,107,Google,Desktop,Products,Contact,No,Yes
+S0929,U0194,3,1177,Google,Mobile,Pricing,Blog,No,Yes
+S0930,U0392,9,444,Social Media,Mobile,Products,Contact,No,Yes
+S0931,U0026,5,646,Google,Desktop,Products,About,No,No
+S0932,U0435,3,1119,Google,Mobile,Pricing,Products,No,No
+S0933,U0173,11,597,Google,Mobile,Products,Blog,No,No
+S0934,U0300,1,353,Direct,Desktop,Pricing,Contact,Yes,No
+S0935,U0645,10,580,Google,Mobile,Home,Checkout,No,No
+S0936,U0326,12,620,Direct,Mobile,Pricing,Contact,No,No
+S0937,U0410,6,252,Google,Mobile,Home,About,No,No
+S0938,U0118,15,570,Google,Mobile,Products,About,No,No
+S0939,U0225,2,969,Social Media,Desktop,Pricing,Pricing,No,No
+S0940,U0532,13,41,Direct,Desktop,Products,Contact,No,No
+S0941,U0113,3,400,Google,Mobile,Pricing,About,No,No
+S0942,U0140,1,286,Direct,Desktop,Home,Checkout,Yes,No
+S0943,U0559,9,541,Direct,Mobile,Home,Home,No,No
+S0944,U0001,8,1187,Referral,Mobile,Pricing,Blog,No,No
+S0945,U0090,12,392,Social Media,Desktop,Home,Home,No,Yes
+S0946,U0654,2,1101,Social Media,Mobile,Products,Blog,No,No
+S0947,U0320,15,893,Social Media,Mobile,Products,Checkout,No,Yes
+S0948,U0550,12,223,Referral,Mobile,Blog,Contact,No,No
+S0949,U0139,11,385,Referral,Mobile,Home,Pricing,No,No
+S0950,U0511,8,753,Social Media,Mobile,Products,About,No,No
+S0951,U0259,12,222,Referral,Desktop,Pricing,About,No,No
+S0952,U0673,14,88,Referral,Mobile,Home,About,No,No
+S0953,U0690,9,637,Referral,Mobile,Products,Contact,No,No
+S0954,U0010,1,613,Social Media,Mobile,Home,Blog,Yes,No
+S0955,U0261,13,791,Social Media,Desktop,Pricing,Checkout,No,No
+S0956,U0650,5,1010,Social Media,Desktop,Products,About,No,No
+S0957,U0172,8,689,Referral,Desktop,Blog,Home,No,No
+S0958,U0013,15,67,Social Media,Desktop,Blog,About,No,Yes
+S0959,U0168,11,1059,Referral,Desktop,Home,Contact,No,No
+S0960,U0642,14,890,Google,Mobile,Pricing,Checkout,No,No
+S0961,U0596,2,456,Referral,Mobile,Products,Pricing,No,No
+S0962,U0321,4,75,Direct,Desktop,Pricing,Checkout,No,Yes
+S0963,U0319,7,1077,Social Media,Tablet,Products,Home,No,No
+S0964,U0613,3,1130,Social Media,Desktop,Home,About,No,Yes
+S0965,U0329,13,1021,Direct,Mobile,Products,About,No,Yes
+S0966,U0550,12,236,Referral,Mobile,Pricing,Products,No,No
+S0967,U0419,5,783,Google,Mobile,Pricing,Blog,No,No
+S0968,U0606,8,688,Direct,Desktop,Home,Home,No,No
+S0969,U0095,12,610,Direct,Mobile,Pricing,Products,No,No
+S0970,U0581,10,388,Referral,Mobile,Products,Checkout,No,No
+S0971,U0318,3,718,Social Media,Desktop,Home,Pricing,No,No
+S0972,U0236,4,316,Referral,Mobile,Products,Blog,No,No
+S0973,U0334,14,788,Direct,Desktop,Pricing,Home,No,No
+S0974,U0376,15,513,Direct,Mobile,Home,About,No,No
+S0975,U0459,9,277,Social Media,Mobile,Products,Checkout,No,No
+S0976,U0137,14,17,Social Media,Mobile,Pricing,Home,No,No
+S0977,U0588,14,517,Social Media,Desktop,Pricing,About,No,No
+S0978,U0547,7,485,Referral,Mobile,Blog,Blog,No,No
+S0979,U0513,1,173,Social Media,Mobile,Pricing,About,Yes,No
+S0980,U0296,14,494,Direct,Tablet,Products,Pricing,No,Yes
+S0981,U0320,12,1105,Direct,Mobile,Home,Checkout,No,No
+S0982,U0572,4,576,Google,Desktop,Blog,Contact,No,No
+S0983,U0349,4,914,Referral,Desktop,Pricing,About,No,Yes
+S0984,U0229,9,568,Google,Mobile,Pricing,Pricing,No,No
+S0985,U0270,6,247,Direct,Desktop,Pricing,Contact,No,No
+S0986,U0291,9,1137,Google,Mobile,Products,Checkout,No,No
+S0987,U0165,12,563,Direct,Desktop,Blog,Blog,No,No
+S0988,U0005,15,837,Google,Mobile,Products,Blog,No,Yes
+S0989,U0379,6,477,Social Media,Desktop,Blog,Checkout,No,No
+S0990,U0078,6,395,Google,Mobile,Home,Checkout,No,Yes
+S0991,U0410,5,784,Social Media,Desktop,Products,Home,No,No
+S0992,U0574,5,857,Social Media,Mobile,Products,Pricing,No,No
+S0993,U0132,2,396,Referral,Mobile,Home,Pricing,No,No
+S0994,U0601,8,886,Social Media,Mobile,Blog,Checkout,No,No
+S0995,U0042,8,268,Social Media,Mobile,Pricing,Products,No,No
+S0996,U0089,11,292,Google,Desktop,Home,Products,No,Yes
+S0997,U0402,13,49,Direct,Mobile,Pricing,Contact,No,Yes
+S0998,U0296,1,495,Referral,Tablet,Pricing,Contact,Yes,No
+S0999,U0295,8,938,Social Media,Tablet,Home,Products,No,Yes
+S1000,U0616,5,229,Referral,Desktop,Blog,Checkout,No,No
